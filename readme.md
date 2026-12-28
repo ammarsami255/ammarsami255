@@ -1,117 +1,82 @@
 
-<h1 align="center">Hi 👋, I'm Ammar Sami</h1>
+<h2 align="left">Hi 👋! I'm Ammar Sami, an AI / Machine Learning Engineer from Egypt.</h2>
 
-<h3 align="center">
-AI / Machine Learning Engineer | Computer Vision & Agentic AI
-</h3>
+🎓 Software Engineering Student at New Cairo Technological University.
 
-<p align="center">
-  <a href="https://ammar-sami-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Work-0F766E?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/ammarsami255">
-    <img src="https://img.shields.io/badge/GitHub-ammarsami255-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/ammar-sami-565aa421b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+🧠 Interested in AI Research, Deep Learning, Computer Vision & Agentic AI.
 
----
+💻 Experienced with Python, C++, PyTorch, OpenCV, LangGraph and modern AI tools.
 
-### 👨‍💻 About Me
+🚀 Building AI-powered applications, computer vision systems, and autonomous agents.
 
-I'm Ammar Sami, a Software Engineering student at New Cairo Technological University, Egypt, passionate about building practical AI systems and intelligent applications.
+🌐 Portfolio: [ammar-sami-portfolio.vercel.app](https://ammar-sami-portfolio.vercel.app/)
 
-My main interests are:
+📫 Let's connect and collaborate!
 
-- 🧠 Machine Learning & Deep Learning
-- 👁️ Computer Vision and Visual AI Systems
-- 🤖 Agentic AI and LLM-powered Applications
-- ⚙️ AI Automation and Intelligent Agents
-- 🔬 Experimenting with AI research and applied solutions
-
-I enjoy turning AI concepts into working systems, experimenting with different architectures, and building projects that solve real-world problems.
-
-### 🚀 Featured Projects
-
-Explore my portfolio to discover my projects, technical work, and the problems I enjoy solving.
-
-**Some areas I've worked on:**
-
-- **Computer Vision:** Object Detection, Image Segmentation, Visual Understanding, and AI-powered automation.
-- **Agentic AI:** Multi-step AI workflows, agent evaluation, tool calling, and reliability testing.
-- **Deep Learning:** CNNs, Transfer Learning, Autoencoders, GANs, RNNs, LSTMs, and GRUs.
-- **AI Automation:** Local AI agents capable of interacting with desktop environments.
-
-### 🛠️ Tech Stack
-
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts" />
-</p>
-
-**AI & Machine Learning**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv" />
-</p>
-
-- Scikit-learn
-- Hugging Face
-- TorchVision
-- TensorFlow Lite
-- MediaPipe
-- LangGraph
-- DeepEval
-- Grounding DINO
-- SAM 2
-
-**Development & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,react,flutter,firebase" />
-</p>
-
-- REST APIs
-- Local LLMs
-- llama.cpp
-- LM Studio
-- Computer Use Automation
-
-### 📌 Current Focus
-
-- Building reliable AI agents and evaluating their performance.
-- Exploring advanced Computer Vision applications.
-- Developing local AI systems with open-source models.
-- Improving my understanding of modern AI architectures and research.
-
-### 📊 GitHub Statistics
+###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammarsami255&show_icons=true&theme=transparent&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarsami255&layout=compact&theme=transparent&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ammarsami255&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ammarsami255&layout=compact&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=ammarsami255&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
 </div>
 
-### 🤝 Let's Connect
+###
 
-I'm always interested in collaborating on AI projects, research-oriented work, and engineering challenges.
+<img align="right" height="150" src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" />
 
-<p align="left">
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="30" alt="firebase" />
+</div>
+
+###
+
+<div align="left">
   <a href="mailto:ammarsami255@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="gmail" />
   </a>
   <a href="https://www.linkedin.com/in/ammar-sami-565aa421b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin" />
   </a>
-  <a href="https://ammar-sami-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20Projects-0F766E?style=for-the-badge" />
+  <a href="https://www.facebook.com/ammar.sami.165470">
+    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&style=for-the-badge" height="35" alt="facebook" />
   </a>
-</p>
+</div>
 
----
+###
 
-<p align="center">
-  <i>Building, experimenting, and learning one project at a time.</i>
-</p>
+<br clear="both">
+
+<img src="https://raw.githubusercontent.com/ammarsami255/ammarsami255/output/snake.svg" alt="Snake animation" />
+
+###
+
+<div align="center">
+  <img src="https://profile-counter.glitch.me/ammarsami255/count.svg?" alt="Profile views" />
+</div>
+
+###

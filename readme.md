@@ -6,7 +6,7 @@
   <br><br>
   🧠 Focused on Deep Learning, Computer Vision, and Agentic AI.
   <br><br>
-  💻 Working with Python, C++, PyTorch, OpenCV, LangGraph, and AI tools.
+  💻 Working with Python, C++, PyTorch, OpenCV, LangGraph, and DeepEval.
   <br><br>
   🚀 Building AI-powered applications, computer vision systems, and autonomous agents.
   <br><br>
@@ -18,9 +18,9 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammarsami255&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ammarsami255&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarsami255&layout=compact&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ammarsami255&layout=compact&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Top languages" />
 
   <img src="https://streak-stats.demolab.com?user=ammarsami255&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="GitHub streak" />
 </div>
